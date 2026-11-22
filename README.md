@@ -14,6 +14,25 @@ than runnable implementations. Licensed under [MIT](LICENSE).
 
 ---
 
+<p align="center">
+  <a href="notes/README.md"><img alt="Theory notes" src="https://img.shields.io/badge/Theory%20notes-6D28D9?style=for-the-badge" height="32"></a>
+  <a href="code/08_mc_vs_td/mc_td_demo.ipynb"><img alt="Monte Carlo vs TD" src="https://img.shields.io/badge/Monte%20Carlo%20vs%20TD-1D4ED8?style=for-the-badge" height="32"></a>
+  <a href="code/10_deep_q_network/README.md"><img alt="Deep Q-learning" src="https://img.shields.io/badge/Deep%20Q--learning-0F766E?style=for-the-badge" height="32"></a>
+  <a href="code/15_rlhf_basics/rlhf_live_seminar.ipynb"><img alt="RLHF seminar" src="https://img.shields.io/badge/RLHF%20seminar-A12855?style=for-the-badge" height="32"></a>
+</p>
+
+<details>
+<summary>Choose a practice track</summary>
+
+| If you want to practice | Start here |
+| --- | --- |
+| Comparing two value-estimation methods | [Monte Carlo vs TD](code/08_mc_vs_td/README.md) |
+| Translating the Bellman update into code | [Q-learning walkthrough](code/09_q_learning_bellman/README.md) |
+| Updating policies directly | [Policy-gradient exercise](code/11_policy_gradient/README.md) |
+| Working through an RLHF example | [RLHF seminar guide](code/15_rlhf_basics/README.md) |
+
+</details>
+
 ## 📘 Overview
 
 | Parameter | Description |
